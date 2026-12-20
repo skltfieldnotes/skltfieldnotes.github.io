@@ -48,7 +48,8 @@ section{padding:110px 0}
 .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--i);color:#fff;display:flex;align-items:flex-end}
 .wall{position:absolute;inset:-6%;display:grid;grid-template-columns:repeat(9,1fr);grid-auto-rows:max-content;align-content:start;gap:6px;transform:rotate(-4deg) scale(1.08);animation:drift 60s linear infinite alternate}
 .wall span{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:#3a2c26}
-.wall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05);opacity:0;transition:opacity .8s ease}.wall img.on{opacity:.9}.wall img.top{z-index:1}.wall img[src*="_osm"]{filter:saturate(.45) brightness(.78) contrast(1.08)}
+.wall i{position:absolute;inset:0;background-repeat:no-repeat;opacity:.9;transition:opacity .64s ease}.wall i.s{background-image:url(/img/wall/big_sat.jpg);filter:saturate(.75) contrast(1.05)}
+.wall i.m{background-image:url(/img/wall/big_osm.jpg);filter:saturate(.45) brightness(.78) contrast(1.08);opacity:0}.wall span.o i.m{opacity:.9}
 .wcred{position:absolute;right:14px;bottom:10px;z-index:3;font-size:10px;letter-spacing:.4px;color:rgba(255,255,255,.55)}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,33,29,.55) 0%,rgba(43,33,29,.35) 35%,rgba(43,33,29,.92) 78%,#2B211D 100%)}
 .hero .w{position:relative;z-index:2;width:100%;padding-bottom:9vh}
