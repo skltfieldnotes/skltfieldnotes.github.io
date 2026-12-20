@@ -111,6 +111,38 @@ section{padding:110px 0}
 .ro b{display:block;font-size:var(--h2);line-height:1.05;color:#fff;margin-top:6px}
 .ro span{display:block;font-size:var(--sm);color:rgba(255,255,255,.66);margin-top:8px;letter-spacing:.4px}
 .ro a.btn{margin-top:18px}
+/* two doors */
+.doorsec{padding:80px 0 20px}.doors{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.door{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;color:#fff;text-decoration:none;background:var(--i)}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.door:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,33,29,0) 30%,rgba(43,33,29,.92))}
+.door:hover img{transform:scale(1.04);opacity:.38}
+.door .dt{position:absolute;left:0;right:0;bottom:0;padding:32px 34px;z-index:2}
+.door small{font-size:var(--sm);letter-spacing:3px;color:var(--t);font-weight:700;text-transform:uppercase}
+.door h3{font-size:var(--h2);color:#fff;margin-top:8px;line-height:1.05}
+.door p{font-size:var(--f);color:rgba(255,255,255,.86);margin-top:10px;max-width:460px;line-height:1.5}
+.door .go{display:inline-block;margin-top:18px;background:var(--t);color:#fff;font-size:var(--sm);font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:12px 16px}
+/* QR pair */
+.qpair{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px}
+.qcard{text-align:center;border:1px solid rgba(176,124,92,.45);padding:34px 24px}
+.qcard .code{display:inline-block;background:#fff;padding:14px;border:6px solid var(--t);margin-bottom:22px}.qcard .code img{width:220px;display:block}
+.qcard h3{font-size:var(--h2);line-height:1.1;color:#fff;margin-top:8px}.qcard .url{font-size:var(--f);font-weight:700;color:rgba(255,255,255,.8);margin-top:10px}
+.qcard .btns{justify-content:center}
+/* exhibition page */
+.exgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.plan{border:2px dashed rgba(176,124,92,.7);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;gap:12px;background:var(--p)}
+.plan b{font-size:var(--h2);color:var(--b);line-height:1.1}.plan span{font-size:var(--f);color:var(--s);max-width:320px}
+.plan .fmap .ring{stroke:rgba(176,124,92,.6)}.plan .fmap .dot{fill:var(--t);stroke:#fff}.plan .fmap .spoke{stroke:rgba(43,33,29,.08)}
+.wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;margin-top:40px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:50px}.plans figure{margin:0}.plans img{width:100%;display:block;border:1px solid rgba(138,125,118,.35);background:#fff}
+.plans figcaption{font-size:var(--f);color:var(--s);margin-top:12px}.plans figcaption b{display:block;color:var(--b);font-size:var(--h3,22px)}
+.wk small{display:block;font-size:var(--sm);letter-spacing:2.4px;font-weight:700;color:var(--t);text-transform:uppercase;margin-bottom:10px}
+@media(max-width:800px){.plans{grid-template-columns:1fr}}
+.wk>div{background:#fff;border-top:3px solid var(--t);padding:26px;min-height:170px}.wk b{display:block;font-size:var(--f);color:var(--b)}.wk span{display:block;font-size:var(--f);color:var(--s);margin-top:8px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:10px}
+.info>div{border-top:2px solid var(--t);padding-top:14px}.info small{display:block;font-size:var(--sm);letter-spacing:2.6px;font-weight:700;color:var(--t);text-transform:uppercase}
+.info b{display:block;font-size:var(--h2);line-height:1.1;color:#fff;margin-top:10px}.info span{display:block;font-size:var(--f);color:rgba(255,255,255,.75);margin-top:8px}
+@media(max-width:800px){.doors,.qpair,.exgrid,.info{grid-template-columns:1fr}.door{aspect-ratio:5/4}.door .dt{padding:22px}.doorsec{padding:56px 0 0}.exgrid{gap:40px}}
 /* two text columns */
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
 .num{font-size:var(--h1);font-weight:700;color:var(--t);line-height:.9;letter-spacing:-.03em}
