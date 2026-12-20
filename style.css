@@ -114,6 +114,12 @@ section{padding:110px 0}
 .ro b{display:block;font-size:var(--h2);line-height:1.05;color:#fff;margin-top:6px}
 .ro span{display:block;font-size:var(--sm);color:rgba(255,255,255,.66);margin-top:8px;letter-spacing:.4px}
 .ro a.btn{margin-top:18px}
+/* globe nudge */
+.mapwrap{position:relative}.nudge{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 20px));background:var(--t);color:#fff;font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;padding:9px 13px;white-space:nowrap;opacity:0;transition:opacity .35s}
+.nudge:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--t)}
+.nudge.on{opacity:1;animation:nbob .9s ease-in-out 2}@keyframes nbob{50%{transform:translate(-50%,calc(-100% - 28px))}}
+.nring{position:absolute;z-index:5;pointer-events:none;border:2px solid #fff;border-radius:50%;transform:translate(-50%,-50%);width:10px;height:10px;opacity:0;animation:nring 1s ease-out 2}
+@keyframes nring{0%{width:10px;height:10px;opacity:1}100%{width:58px;height:58px;opacity:0}}
 /* two doors */
 .doorsec{padding:90px 0}.doors{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
 .door{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;color:#fff;text-decoration:none;background:var(--i)}
